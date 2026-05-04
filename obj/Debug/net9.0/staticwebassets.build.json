@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "REv6RM/zxCMV/+boM0duBuHH3AcFAVffQAhwt5RIWfE=",
+  "Source": "server-sent-even",
+  "BasePath": "_content/server-sent-even",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\server-sent-even.props" />
+</Project>
